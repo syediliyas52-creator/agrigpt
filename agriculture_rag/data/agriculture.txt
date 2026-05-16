@@ -1,0 +1,237 @@
+Rice grows best in warm climates with reliable water availability. Good land preparation, healthy seedlings, balanced fertilizer, and proper water management improve rice yield.
+
+Wheat requires well-drained soil and moderate temperatures. Timely sowing, certified seed, weed control, and balanced nitrogen application are important for high productivity.
+
+Soil testing helps farmers understand nutrient levels and soil pH. Fertilizer should be applied based on crop requirement and soil test recommendations.
+
+Nitrogen supports leaf and stem growth. Phosphorus supports root development and early crop establishment. Potassium improves stress tolerance, disease resistance, and grain quality.
+
+Mulching reduces evaporation, suppresses weeds, moderates soil temperature, and protects the soil surface from erosion.
+
+Maize grows well in fertile, well-drained soil with warm temperatures and good sunlight. Proper spacing, timely weeding, and nitrogen application are important for strong cob development. Water stress during flowering can reduce grain formation.
+
+Sugarcane requires deep fertile soil, warm weather, and regular irrigation. Setts should be selected from healthy cane. Earthing up, trash mulching, and balanced fertilization improve cane growth and sugar recovery.
+
+Cotton grows best in black soil with good drainage. Excess waterlogging can damage cotton roots. Important practices include seed treatment, timely sowing, integrated pest management, and monitoring for bollworms and sucking pests.
+
+Groundnut is a legume crop that improves soil nitrogen. It needs loose, well-drained sandy loam soil for peg penetration and pod development. Calcium availability is important during pod formation.
+
+Pulses such as pigeon pea, chickpea, green gram, and black gram improve soil fertility through nitrogen fixation. They usually need less nitrogen fertilizer than cereal crops but benefit from phosphorus and sulfur.
+
+Tomato requires nursery-raised seedlings, fertile soil, regular irrigation, and staking in many varieties. Common problems include fruit borer, leaf curl virus, early blight, and bacterial wilt. Crop rotation helps reduce soil-borne diseases.
+
+Onion grows well in loose soil with good drainage. It requires careful irrigation because both drought and waterlogging reduce bulb quality. Proper curing after harvest improves storage life.
+
+Potato needs cool weather and loose soil for tuber development. Seed tubers should be disease-free. Earthing up protects developing tubers from sunlight and prevents greening.
+
+Banana requires fertile soil, warm humid climate, and regular water supply. Drip irrigation and fertigation are useful in banana cultivation. Propping may be needed to protect plants carrying heavy bunches.
+
+Mango orchards need good drainage, sunlight, pruning, and proper spacing. Flowering and fruit set are affected by weather, irrigation, and nutrient balance. Fruit fly and powdery mildew are important problems in mango.
+
+Soil pH affects nutrient availability. Most crops grow well in slightly acidic to neutral soil. Very acidic soil may need lime, while alkaline soil may require organic matter, gypsum, and careful nutrient management.
+
+Micronutrients such as zinc, boron, iron, manganese, copper, and molybdenum are needed in small quantities but are essential for healthy crop growth. Zinc deficiency is common in rice and maize in many regions.
+
+Organic farming avoids synthetic fertilizers and pesticides and relies on compost, green manure, crop rotation, biological pest control, and natural soil fertility. Certification may be needed if produce is sold as organic.
+
+Green manure crops such as sunhemp and dhaincha are grown and incorporated into soil before flowering. They add organic matter, improve soil structure, and increase nitrogen availability.
+
+Biofertilizers contain beneficial microorganisms. Rhizobium is useful for legumes, Azotobacter and Azospirillum support nitrogen availability, and phosphate-solubilizing bacteria help release phosphorus.
+
+Integrated nutrient management combines organic manure, crop residues, biofertilizers, and chemical fertilizers. This approach improves soil health while meeting crop nutrient demand.
+
+Waterlogging reduces oxygen around roots and can cause yellowing, root rot, and poor crop growth. Drainage channels, raised beds, and suitable crop selection help manage waterlogged fields.
+
+Drought stress causes leaf rolling, wilting, flower drop, poor grain filling, and low yield. Mulching, drought-tolerant varieties, timely irrigation, and soil organic matter help reduce drought damage.
+
+Salinity affects seed germination and water uptake. Salt-tolerant varieties, good drainage, quality irrigation water, gypsum application in sodic soils, and leaching salts below the root zone can help.
+
+Weed control is important during the early crop growth stage because weeds compete for light, water, nutrients, and space. Manual weeding, mulching, crop rotation, herbicides, and cover crops can reduce weed pressure.
+
+Post-harvest losses occur due to poor drying, pests, mold, rough handling, and improper storage. Clean storage bags, safe moisture levels, aeration, and pest control improve grain storage.
+
+Safe grain storage requires drying grains to recommended moisture levels before storage. Wet grain can develop fungal growth and may produce harmful toxins.
+
+Climate-smart agriculture improves productivity while reducing climate risks. Practices include drought-tolerant varieties, efficient irrigation, crop diversification, agroforestry, soil conservation, and weather-based advisories.
+
+Agroforestry combines trees with crops or livestock. Trees can provide shade, fodder, fruits, timber, wind protection, soil improvement, and additional income.
+
+Protected cultivation uses structures such as polyhouses, shade nets, and low tunnels to manage temperature, humidity, insects, and rainfall impact. It is useful for high-value vegetables and nursery production.
+
+Precision agriculture uses sensors, GPS, drones, satellite images, and data analysis to apply water, fertilizer, and pesticides more accurately. It can reduce input cost and improve resource efficiency.
+
+Farm mechanization saves labor and time. Seed drills improve sowing uniformity, sprayers improve pesticide application, harvesters reduce harvesting time, and threshers reduce post-harvest labor.
+
+Crop insurance helps farmers reduce financial risk from drought, flood, pest attack, disease, and extreme weather. Farmers should understand coverage, premium, claim process, and cutoff dates.
+
+Agricultural Unit Conversions
+1 hectare equals 10,000 square meters.
+1 acre equals about 4,047 square meters.
+1 hectare equals about 2.47 acres.
+1 acre equals about 0.405 hectares.
+1 quintal equals 100 kilograms.
+1 tonne equals 1,000 kilograms.
+1 kilogram equals 1,000 grams.
+1 liter of water weighs about 1 kilogram.
+1 cubic meter of water equals 1,000 liters.
+
+Plant Population Formula
+Plant population per hectare can be calculated as:
+Plant population = 10,000 square meters / (row spacing in meters x plant spacing in meters)
+Example: If row spacing is 0.5 meters and plant spacing is 0.2 meters, plant population = 10,000 / (0.5 x 0.2) = 100,000 plants per hectare.
+
+Seed Rate Formula
+Seed rate depends on plant population, seed weight, germination percentage, and field survival.
+Basic formula:
+Seed required = desired plant population x seed weight per seed / germination fraction
+If germination is 80 percent, use 0.80 in the formula.
+
+Fertilizer Nutrient Calculation
+Fertilizer bags contain nutrients in percentage form.
+Urea contains about 46 percent nitrogen.
+DAP contains about 18 percent nitrogen and 46 percent phosphorus pentoxide.
+MOP contains about 60 percent potassium oxide.
+To calculate fertilizer quantity:
+Fertilizer required = nutrient required / nutrient percentage as decimal.
+Example: To supply 50 kg nitrogen using urea, urea required = 50 / 0.46 = 108.7 kg.
+
+NPK Meaning
+NPK values show the percentage of nitrogen, phosphorus pentoxide, and potassium oxide in a fertilizer.
+For example, 10-26-26 fertilizer contains 10 percent nitrogen, 26 percent phosphorus pentoxide, and 26 percent potassium oxide.
+If 100 kg of 10-26-26 fertilizer is applied, it supplies 10 kg nitrogen, 26 kg phosphorus pentoxide, and 26 kg potassium oxide.
+
+Yield Calculation
+Yield per hectare can be calculated as:
+Yield = total produce weight / cultivated area.
+Example: If a farmer harvests 4,000 kg from 2 hectares, yield = 4,000 / 2 = 2,000 kg per hectare.
+Yield per acre can be calculated by dividing total produce by cultivated acres.
+
+Harvest Index
+Harvest index measures the portion of total plant biomass that becomes economic yield.
+Harvest index = economic yield / total biological yield.
+Example: If grain yield is 4 tonnes and total biomass is 10 tonnes, harvest index = 4 / 10 = 0.40 or 40 percent.
+
+Moisture Content Calculation
+Moisture content affects grain storage and selling weight.
+Moisture percentage = ((wet weight - dry weight) / wet weight) x 100.
+Example: If wet grain weighs 100 kg and dry grain weighs 88 kg, moisture = ((100 - 88) / 100) x 100 = 12 percent.
+
+Water Requirement Calculation
+Water volume can be calculated from irrigation depth and field area.
+Water volume in cubic meters = area in square meters x irrigation depth in meters.
+Example: Applying 50 mm water to 1 hectare:
+50 mm = 0.05 meters.
+Volume = 10,000 x 0.05 = 500 cubic meters.
+500 cubic meters equals 500,000 liters.
+
+Rainfall Volume Calculation
+Rainfall over a farm can be converted to water volume.
+Water volume in liters = rainfall in millimeters x area in square meters.
+Example: 10 mm rain on 1 hectare gives 10 x 10,000 = 100,000 liters of water.
+
+Cost of Cultivation
+Cost of cultivation includes seed, fertilizer, pesticide, labor, machinery, irrigation, rent, transport, and other expenses.
+Total cost = sum of all input costs.
+Gross income = yield x market price.
+Net profit = gross income - total cost.
+Benefit cost ratio = gross income / total cost.
+If gross income is 80,000 and total cost is 50,000, net profit is 30,000 and benefit cost ratio is 1.6.
+
+Types of Soil and pH Values
+Soil type affects water holding capacity, drainage, nutrient availability, root growth, and crop selection.
+
+Sandy Soil
+Sandy soil has large particles, drains water quickly, warms fast, and has low nutrient holding capacity. It is suitable for groundnut, watermelon, carrot, potato, and some vegetables if irrigation and fertilizer are managed carefully.
+Typical pH range: 5.5 to 7.5.
+
+Clay Soil
+Clay soil has very small particles, holds water and nutrients well, but may become sticky when wet and hard when dry. It is suitable for rice, wheat, sugarcane, and cotton when drainage is managed properly.
+Typical pH range: 6.0 to 8.0.
+
+Loamy Soil
+Loamy soil is a balanced mixture of sand, silt, and clay. It has good drainage, good water holding capacity, and good nutrient availability. It is one of the best soil types for most crops.
+Typical pH range: 6.0 to 7.5.
+
+Silty Soil
+Silty soil has fine particles, holds moisture well, and is usually fertile. It can become compacted if not managed properly. It is suitable for wheat, rice, vegetables, and fodder crops.
+Typical pH range: 6.0 to 7.5.
+
+Black Soil
+Black soil is rich in clay and has high moisture holding capacity. It is common in cotton-growing areas and is also suitable for soybean, sorghum, pigeon pea, and wheat. Drainage is important because black soil can hold too much water.
+Typical pH range: 7.0 to 8.5.
+
+Red Soil
+Red soil often contains iron oxides and may be low in nitrogen, phosphorus, and organic matter. It needs compost, manure, and balanced fertilizer. It can support groundnut, millets, pulses, cotton, and vegetables.
+Typical pH range: 5.5 to 7.0.
+
+Alluvial Soil
+Alluvial soil is deposited by rivers and is usually fertile. It is suitable for rice, wheat, sugarcane, maize, pulses, oilseeds, and vegetables.
+Typical pH range: 6.5 to 8.0.
+
+Laterite Soil
+Laterite soil is found in high rainfall regions and may be acidic and low in fertility. It needs liming, organic matter, and nutrient management. It can support tea, coffee, cashew, coconut, and rubber in suitable climates.
+Typical pH range: 4.5 to 6.5.
+
+Saline Soil
+Saline soil contains excess soluble salts. It reduces water uptake by plants and can cause poor germination and stunted growth. Salt-tolerant crops, drainage, leaching, and good irrigation water help manage saline soil.
+Typical pH range: usually less than 8.5, but electrical conductivity is high.
+
+Alkaline or Sodic Soil
+Alkaline soil has high pH and poor structure due to excess sodium. It can reduce nutrient availability and water infiltration. Gypsum, organic matter, drainage, and salt-tolerant crops are useful for management.
+Typical pH range: above 8.5.
+
+Acidic Soil
+Acidic soil can reduce availability of phosphorus, calcium, and magnesium, and may increase aluminum toxicity. Lime application, organic matter, and acid-tolerant crop varieties help manage acidic soil.
+Typical pH range: below 6.0.
+
+Ideal Soil pH for Common Crops
+Rice grows well at pH 5.5 to 7.0.
+Wheat grows well at pH 6.0 to 7.5.
+Maize grows well at pH 5.8 to 7.0.
+Cotton grows well at pH 6.0 to 8.0.
+Sugarcane grows well at pH 6.0 to 8.0.
+Groundnut grows well at pH 6.0 to 7.5.
+Soybean grows well at pH 6.0 to 7.5.
+Chickpea grows well at pH 6.0 to 8.0.
+Tomato grows well at pH 6.0 to 7.0.
+Potato grows well at pH 5.0 to 6.5.
+Onion grows well at pH 6.0 to 7.5.
+Banana grows well at pH 6.0 to 7.5.
+Mango grows well at pH 5.5 to 7.5.
+
+Soil pH Interpretation
+pH below 5.5 is strongly acidic for many crops.
+pH 5.5 to 6.5 is slightly acidic and suitable for many crops.
+pH 6.5 to 7.5 is near neutral and ideal for most crops.
+pH 7.5 to 8.5 is slightly alkaline and may reduce micronutrient availability.
+pH above 8.5 is strongly alkaline or sodic and needs special management.
+
+Real-Time Agriculture Data
+Real-time agriculture data means information that changes daily, hourly, or seasonally and helps farmers make timely decisions.
+
+Weather Data
+Real-time weather data includes temperature, rainfall, humidity, wind speed, solar radiation, and weather forecasts. Farmers use it for irrigation planning, pesticide spraying, sowing decisions, and harvest planning.
+
+Rainfall Data
+Rainfall data helps farmers decide whether irrigation is needed. Heavy rainfall alerts help protect crops from flooding, nutrient leaching, and disease outbreaks.
+
+Soil Moisture Data
+Soil moisture sensors measure water available in the root zone. This helps decide when and how much to irrigate. Soil moisture data is very useful for drip irrigation and water-saving agriculture.
+
+Market Price Data
+Real-time market price data helps farmers decide when and where to sell produce. It includes crop price, mandi price, wholesale price, demand, and price trends.
+
+Pest and Disease Alert Data
+Pest and disease alerts are based on field reports, weather conditions, and expert advisories. High humidity and warm temperature can increase fungal disease risk, while certain seasons increase insect pest pressure.
+
+Satellite and Drone Data
+Satellite and drone images can show crop health, vegetation index, water stress, pest damage, and uneven crop growth. NDVI is a common vegetation index used to monitor crop vigor.
+
+Irrigation Advisory Data
+Irrigation advisories combine weather, soil moisture, crop stage, and rainfall forecast to recommend irrigation timing and quantity.
+
+Fertilizer Advisory Data
+Fertilizer advisories use soil test values, crop stage, expected yield, and nutrient requirement to recommend fertilizer dose.
+
+Real-Time Data Sources for Farming
+Useful real-time data sources include weather apps, government agriculture portals, automatic weather stations, soil sensors, mandi price portals, satellite crop monitoring systems, and local agricultural extension advisories.
